@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trip Expense Settler</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Trip Expense Settler</h1>
+      <p>Split bills & settle up in the fewest transactions.</p>
+      <div class="header-actions">
+        <button id="demoBtn" class="btn-secondary">Load Demo Trip</button>
+        <button id="clearBtn" class="btn-danger">Reset All</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. People in Trip</h2>
+      <div class="row">
+        <input type="text" id="personInput" placeholder="Enter name (e.g., Arjun)" />
+        <button id="addPersonBtn" class="btn-primary">Add</button>
+      </div>
+      <div id="peopleList" class="badges"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Add an Expense</h2>
+      <div class="form-grid">
+        <input type="text" id="expenseTitle" placeholder="What was it for? (e.g., Dinner)" />
+        <input type="number" id="expenseAmount" placeholder="Amount (₹)" min="1" />
+        <select id="paidBySelect">
+          <option value="">Who paid?</option>
+        </select>
+      </div>
+      <div class="split-box">
+        <p class="small-label">Split equally between:</p>
+        <div id="splitCheckboxes" class="checkbox-group"></div>
+      </div>
+      <button id="addExpenseBtn" class="btn-primary full-width">Add Expense</button>
+      <ul id="expenseList" class="item-list"></ul>
+    </section>
+
+    <section class="card highlight">
+      <div class="summary-header">
+        <h2>3. Who Pays Whom</h2>
+        <span id="totalSpent" class="total-badge">Total: ₹0</span>
+      </div>
+      <ul id="settlementList" class="settlement-list"></ul>
+      <button id="copyBtn" class="btn-secondary full-width">Copy Summary for WhatsApp</button>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
