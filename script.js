@@ -53,7 +53,7 @@ function renderExpenses() {
     expenseList.appendChild(li);
   });
 
-  totalSpentEl.textContent =` Total: ₹${total.toFixed(0)}`;
+  totalSpentEl.textContent = `Total: ₹${total.toFixed(0)}`;
 }
 
 function deleteExpense(index) {
