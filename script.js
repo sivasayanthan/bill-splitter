@@ -34,7 +34,7 @@ function renderPeople() {
     paidBySelect.appendChild(opt);
 
     const label = document.createElement("label");
-    label.innerHTML = <input type="checkbox" value="${person}" checked /> ${person};
+    label.innerHTML = `<input type="checkbox" value="${person}" checked /> ${person}`;
     splitCheckboxes.appendChild(label);
   });
 }
