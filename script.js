@@ -94,7 +94,7 @@ function calculateSettlements() {
   while (i < debtors.length && j < creditors.length) {
     const settleAmount = Math.min(debtors[i].amount, creditors[j].amount);
     const li = document.createElement("li");
-    li.textContent = ${debtors[i].person} pays ${creditors[j].person} ₹${Math.round(settleAmount)};
+    li.textContent = `${debtors[i].person} pays ${creditors[j].person} ₹${Math.round(settleAmount)}`;
     settlementList.appendChild(li);
 
     debtors[i].amount -= settleAmount;
